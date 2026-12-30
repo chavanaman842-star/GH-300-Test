@@ -20,8 +20,8 @@ git clone https://github.com/chavanaman842-star/GH-300-Test.git
 
 - [x] Add `LICENSE` (e.g., MIT)
 - [x] Add `.gitignore`
-- [ ] Add project source code and tests
-- [ ] Set up a GitHub Actions CI workflow
+- [x] Add project source code and tests
+- [x] Set up a GitHub Actions CI workflow
 
 ## Contributing
 
