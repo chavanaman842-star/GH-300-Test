@@ -13,7 +13,8 @@ Practice repository created to learn GitHub workflows, documentation, and open-s
 Clone this repository locally using Git:
 
 ```bash
-git clone https://github.com/chavanaman842-star/GH-300-Test.git
+git clone [https://github.com/chavanaman842-star/GH-300-Test.git](https://github.com/chavanaman842-star/GH-300-Test.git)
+cd GH-300-Test
 ```
 
 ## Planned Additions
