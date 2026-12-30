@@ -19,8 +19,8 @@ cd GH-300-Test
 
 ## Planned Additions
 
-- [ ] Add `LICENSE` (e.g., MIT)
-- [ ] Add `.gitignore`
+- [x] Add `LICENSE` (e.g., MIT)
+- [x] Add `.gitignore`
 - [ ] Add project source code and tests
 - [ ] Set up a GitHub Actions CI workflow
 
